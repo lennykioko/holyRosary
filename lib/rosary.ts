@@ -585,6 +585,14 @@ export const GREGORIAN_VIDEOS: GregorianVideo[] = [
     description:
       "Sacred music given to Catholic Mexico through the intercession of Our Lady — a heavenly accompaniment to prayer.",
   },
+  {
+    videoId: "CitBq4llXk8",
+    title:
+      "Our Lady of Guadalupe Calms the Storm Within | Sacred Chant for Quiet Strength",
+    author: "Gregorian Chants Global",
+    description:
+      "Sacred chant to Our Lady of Guadalupe for troubled hearts — let her calm the storm within and give you quiet strength.",
+  },
 ];
 
 // Donna's sung rosaries — the rosary set to song. Files in /public/01-donna

@@ -922,6 +922,13 @@ export const TESTIMONY_VIDEOS: TestimonyVideo[] = [
     blurb:
       "A testimony of being bound without knowing it — and how the Rosary opened the way out into freedom.",
   },
+  {
+    videoId: "9lyKtX3Oxl0",
+    title: "'Hail Mary' Dispels the Demon — Gabriel Castillo",
+    author: "Shalom World",
+    blurb:
+      "Gabriel Castillo tells how a simple Hail Mary drove back the darkness — a striking witness to the power of Our Lady's prayer.",
+  },
 ];
 
 export const LEARN_MORE_VIDEOS: TestimonyVideo[] = [

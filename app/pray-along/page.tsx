@@ -5,12 +5,12 @@ import { PRAY_CHANNELS, prayVideoLabel } from "@/lib/rosary";
 export const metadata: Metadata = {
   title: "Pray Along",
   description:
-    "Guided rosary videos from Ascension Presents (Fr. Mike Schmitz), Catholic Minute (Ken Yasinski), and My Mother Mary — all four mysteries from each channel.",
+    "Guided rosary videos from Ascension Presents (Fr. Mike Schmitz), Bishop Robert Barron, Catholic Minute (Ken Yasinski), Doug Barry, and My Mother Mary — all four sets of mysteries from each.",
   alternates: { canonical: "/pray-along" },
   openGraph: {
     title: "Pray the Rosary along with a guide",
     description:
-      "Guided rosary videos from Ascension Presents (Fr. Mike Schmitz), Catholic Minute (Ken Yasinski), and My Mother Mary — all four mysteries from each channel.",
+      "Guided rosary videos from Ascension Presents (Fr. Mike Schmitz), Bishop Robert Barron, Catholic Minute (Ken Yasinski), Doug Barry, and My Mother Mary — all four sets of mysteries from each.",
     url: "/pray-along",
     type: "website",
     images: ["/opengraph-image.png"],
@@ -29,7 +29,7 @@ export default function PrayAlongPage() {
         </h1>
         <p className="prose text-text">
           Sometimes the best help to begin is to pray <em>alongside</em>{" "}
-          someone else. Below are the full sets of mysteries from three
+          someone else. Below are the full sets of mysteries from five
           channels — each with a different voice and pace. Tap a card to open
           the video in a quiet player on this page.
         </p>
@@ -61,14 +61,16 @@ export default function PrayAlongPage() {
                 <div key={v.videoId} className="flex flex-col">
                   <div className="text-[11px] font-bold uppercase tracking-[0.12em] text-text-muted mb-2">
                     {v.mystery === "all" ? "All in one" : v.mystery}
+                    {v.author ? ` · ${v.author}` : null}
                   </div>
                   <VideoCard
                     videoId={v.videoId}
                     title={prayVideoLabel(v)}
                     author={
-                      channel.presenter
+                      v.author ??
+                      (channel.presenter
                         ? `${channel.name} · ${channel.presenter}`
-                        : channel.name
+                        : channel.name)
                     }
                     orientation="landscape"
                     variant="compact"

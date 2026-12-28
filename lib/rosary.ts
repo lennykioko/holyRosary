@@ -366,6 +366,8 @@ export type PrayVideo = {
   mystery: MysterySlug | "all";
   videoId: string;
   youtubeTitle: string;
+  // Set when the video comes from someone other than the channel it is listed under.
+  author?: string;
 };
 
 export type PrayChannel = {
@@ -471,6 +473,40 @@ export const PRAY_CHANNELS: PrayChannel[] = [
         mystery: "all",
         videoId: "MhTHMBdyXBg",
         youtubeTitle: "Rosary All Mysteries (20 Decades)",
+      },
+      {
+        mystery: "all",
+        videoId: "44zL1kFIvP8",
+        youtubeTitle: "The Full Rosary - All 20 Mysteries",
+        author: "Doug Barry",
+      },
+    ],
+  },
+  {
+    slug: "doug-barry",
+    name: "Doug Barry",
+    description:
+      "Doug Barry leads each set of mysteries in just under twenty minutes — easy to fit into any day.",
+    videos: [
+      {
+        mystery: "joyful",
+        videoId: "aMAR9MEN1pE",
+        youtubeTitle: "The Rosary - Joyful Mysteries",
+      },
+      {
+        mystery: "sorrowful",
+        videoId: "XHUkx66oAxE",
+        youtubeTitle: "The Rosary - Sorrowful Mysteries",
+      },
+      {
+        mystery: "glorious",
+        videoId: "Pg_JWsxS6EA",
+        youtubeTitle: "The Rosary - Glorious Mysteries",
+      },
+      {
+        mystery: "luminous",
+        videoId: "PVL5CqBr3CA",
+        youtubeTitle: "The Rosary - Luminous Mysteries",
       },
     ],
   },
